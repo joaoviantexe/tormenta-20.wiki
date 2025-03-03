@@ -6,7 +6,7 @@ Todo personagem tem seis atributos, que definem suas competências básicas: **F
 - **Valores 5 ou mais**: Indivíduos heroicos.
 - **Valores negativos**: Abaixo da média (exemplo: uma criança pode ter Força -1, ou um ancião com saúde muito frágil pode ter Constituição -2).
 
-## 🏋️‍♂️ Atributos
+## 🏋️‍♂️ Lista de Atributos
 
 ### 💪 Força (For)
 Seu poder muscular. A **Força** é aplicada em:
